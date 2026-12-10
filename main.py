@@ -1,12 +1,19 @@
-"""The One-Sentence Dev Horror Story entry for make.fun."""
-import os
+"""Emit the one-sentence dev horror entry for the make.fun contest."""
 
-# One sentence, 98 characters, no trailing newline (entry text).
+from pathlib import Path
+
 ENTRY = (
     "The production-only bug was mine, according to a commit signed "
     "with my name and dated next Friday."
 )
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
-    f.write(ENTRY)
+
+def main() -> None:
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    target = output_dir / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8", newline="")
+
+
+if __name__ == "__main__":
+    main()
