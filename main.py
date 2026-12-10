@@ -1,7 +1,7 @@
 """The One-Sentence Dev Horror Story entry for make.fun."""
 import os
 
-# One sentence, 98 characters, no trailing newline.
+# One sentence, 98 characters, no trailing newline (entry text).
 ENTRY = (
     "The production-only bug was mine, according to a commit signed "
     "with my name and dated next Friday."
